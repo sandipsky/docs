@@ -81,7 +81,7 @@ This course takes you from your first component to building and deploying full a
 *Goal: learn the libraries most React teams use, and when each one is worth adding.*
 
 - [ ] [30 Axios](30-axios/notes.md): a friendlier way to call APIs than `fetch`
-- [ ] [31 TanStack Query](31-tanstack-query/notes.md): fetching, caching, and updating server data without writing it all yourself
+- [ ] [31 TanStack Query](31-tanstack-query/notes.md): fetching, caching, and updating server data without writing it all yourself, plus refetching, lazy queries, pagination, and infinite lists
 - [ ] [32 Zod](32-zod/notes.md): checking that data really has the shape you expect
 - [ ] [33 React Hook Form](33-react-hook-form/notes.md): bigger forms with less code, and validation with Zod
 - [ ] [34 Zustand](34-zustand/notes.md): a small, simple store for data many components share

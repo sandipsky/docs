@@ -123,7 +123,7 @@ For step 8, think about who handed `onSubmit` its values. The resolver passes on
 4. **Save** is enabled only when something changed. **Discard changes** puts the saved values back. After a successful save, show `Saved.`, and Save disables again.
 5. Save through your `useUpdateBook()` from chapter 31's exercise 5.
 6. Turn on **Slow 3G**. Click Edit on one book, then quickly on another. The form must end up showing the second book, never the first one's values.
-7. **An experiment.** Start editing a book's title, but don't save. Now change that same book's **author** by hand in `db.json`, then click into another window and back (chapter 31's refetch on window focus). What does the form show? Now try it with RHF's `values` option instead of the "wait, then build" pattern, and then with `resetOptions: { keepDirtyValues: true }` added. Write down what happens each time. Which would you want in a real app, and why? There's no single right answer.
+7. **An experiment.** Start editing a book's title, but don't save. Now change that same book's **author** by hand in `db.json`, then switch to another browser tab and back (chapter 31's refetch on window focus). What does the form show? Now try it with RHF's `values` option instead of the "wait, then build" pattern, and then with `resetOptions: { keepDirtyValues: true }` added. Write down what happens each time. Which would you want in a real app, and why? There's no single right answer.
 
 <details>
 <summary>Hint 1</summary>
